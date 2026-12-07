@@ -1,4 +1,4 @@
-FROM ghcr.io/linuxserver/code-server:version-4.146.0
+FROM ghcr.io/linuxserver/code-server:version-4.149.0
 
 RUN apt-get update && \
     apt-get install -y --no-install-recommends \
